@@ -54,20 +54,18 @@ Custom implementations available.
 
 ---
 
-## Approval Workflow
+## Stages workflow
 
 ![Approval Workflow](images/2.png)
 
 ---
 
-## Editable stages
+## Analytics
 
 ![Customer Access Portal](images/3.png)
 
 ---
 
-## Analytics
 
-![Digital Signature](images/4.png)
 
 ---
